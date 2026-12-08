@@ -56,6 +56,9 @@ type TerraformEphemeralResource interface {
 	TerraformMetaArguments() *map[string]interface{}
 	// Experimental.
 	TerraformResourceType() *string
+	// Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+	// Experimental.
+	AddDependsOn(dependency ITerraformDependable)
 	// Experimental.
 	AddOverride(path *string, value interface{})
 	// Experimental.
@@ -419,6 +422,17 @@ func TerraformEphemeralResource_IsTerraformEphemeralResource(x interface{}) *boo
 	)
 
 	return returns
+}
+
+func (t *jsiiProxy_TerraformEphemeralResource) AddDependsOn(dependency ITerraformDependable) {
+	if err := t.validateAddDependsOnParameters(dependency); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		t,
+		"addDependsOn",
+		[]interface{}{dependency},
+	)
 }
 
 func (t *jsiiProxy_TerraformEphemeralResource) AddOverride(path *string, value interface{}) {

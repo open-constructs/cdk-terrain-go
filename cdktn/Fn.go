@@ -1230,7 +1230,10 @@ func Fn_Lookup(inputMap interface{}, key *string, defaultValue interface{}) inte
 
 // returns a property access expression that accesses the property at the given path in the given inputMap.
 //
-// For example lookupNested(x, ["a", "b", "c"]) will return a Terraform expression like x["a"]["b"]["c"].
+// For example lookupNested(x, ["a", "b", "c"]) will return a Terraform expression like x.a.b.c;
+// identifier-like strings and plain numbers render as attribute access (`.a`, `.0`), anything else
+// in brackets (`["a-b"]`, `[var.k]`). To address one instance of a `for_each` resource, use
+// `res.instanceFqn("key")` instead of putting the key in the path.
 // Experimental.
 func Fn_LookupNested(inputMap interface{}, path *[]interface{}) interface{} {
 	_init_.Initialize()

@@ -13,6 +13,14 @@ import (
 	"github.com/aws/constructs-go/constructs/v10"
 )
 
+func (t *jsiiProxy_TerraformHclModule) validateAddDependsOnParameters(dependency ITerraformDependable) error {
+	if dependency == nil {
+		return fmt.Errorf("parameter dependency is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (t *jsiiProxy_TerraformHclModule) validateAddOverrideParameters(path *string, value interface{}) error {
 	if path == nil {
 		return fmt.Errorf("parameter path is required, but nil was provided")

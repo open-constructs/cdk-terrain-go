@@ -7,6 +7,10 @@ package cdktn
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (t *jsiiProxy_TerraformEphemeralResource) validateAddDependsOnParameters(dependency ITerraformDependable) error {
+	return nil
+}
+
 func (t *jsiiProxy_TerraformEphemeralResource) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }

@@ -56,6 +56,9 @@ type TerraformDataSource interface {
 	TerraformMetaArguments() *map[string]interface{}
 	// Experimental.
 	TerraformResourceType() *string
+	// Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+	// Experimental.
+	AddDependsOn(dependency ITerraformDependable)
 	// Experimental.
 	AddOverride(path *string, value interface{})
 	// Experimental.
@@ -76,6 +79,9 @@ type TerraformDataSource interface {
 	GetStringAttribute(terraformAttribute *string) *string
 	// Experimental.
 	GetStringMapAttribute(terraformAttribute *string) *map[string]*string
+	// Address of one instance of this data source when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `data.type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `data.type.id.key.attr`, which Terraform rejects for `for_each`.
+	// Experimental.
+	InstanceFqn(key interface{}) *string
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) IResolvable
 	// Overrides the auto-generated logical ID with a specific ID.
@@ -422,6 +428,17 @@ func TerraformDataSource_IsTerraformElement(x interface{}) *bool {
 	return returns
 }
 
+func (t *jsiiProxy_TerraformDataSource) AddDependsOn(dependency ITerraformDependable) {
+	if err := t.validateAddDependsOnParameters(dependency); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		t,
+		"addDependsOn",
+		[]interface{}{dependency},
+	)
+}
+
 func (t *jsiiProxy_TerraformDataSource) AddOverride(path *string, value interface{}) {
 	if err := t.validateAddOverrideParameters(path, value); err != nil {
 		panic(err)
@@ -571,6 +588,22 @@ func (t *jsiiProxy_TerraformDataSource) GetStringMapAttribute(terraformAttribute
 		t,
 		"getStringMapAttribute",
 		[]interface{}{terraformAttribute},
+		&returns,
+	)
+
+	return returns
+}
+
+func (t *jsiiProxy_TerraformDataSource) InstanceFqn(key interface{}) *string {
+	if err := t.validateInstanceFqnParameters(key); err != nil {
+		panic(err)
+	}
+	var returns *string
+
+	_jsii_.Invoke(
+		t,
+		"instanceFqn",
+		[]interface{}{key},
 		&returns,
 	)
 

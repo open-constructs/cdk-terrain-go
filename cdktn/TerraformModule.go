@@ -51,6 +51,9 @@ type TerraformModule interface {
 	Source() *string
 	// Experimental.
 	Version() *string
+	// Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+	// Experimental.
+	AddDependsOn(dependency ITerraformDependable)
 	// Experimental.
 	AddOverride(path *string, value interface{})
 	// Experimental.
@@ -310,6 +313,17 @@ func TerraformModule_IsTerraformElement(x interface{}) *bool {
 	)
 
 	return returns
+}
+
+func (t *jsiiProxy_TerraformModule) AddDependsOn(dependency ITerraformDependable) {
+	if err := t.validateAddDependsOnParameters(dependency); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		t,
+		"addDependsOn",
+		[]interface{}{dependency},
+	)
 }
 
 func (t *jsiiProxy_TerraformModule) AddOverride(path *string, value interface{}) {

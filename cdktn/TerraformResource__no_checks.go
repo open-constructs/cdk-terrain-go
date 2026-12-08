@@ -7,6 +7,10 @@ package cdktn
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (t *jsiiProxy_TerraformResource) validateAddDependsOnParameters(dependency ITerraformDependable) error {
+	return nil
+}
+
 func (t *jsiiProxy_TerraformResource) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (t *jsiiProxy_TerraformResource) validateGetStringMapAttributeParameters(te
 }
 
 func (t *jsiiProxy_TerraformResource) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (t *jsiiProxy_TerraformResource) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 
