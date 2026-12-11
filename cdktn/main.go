@@ -1964,6 +1964,231 @@ func init() {
 			return &jsiiProxy_Op{}
 		},
 	)
+	_jsii_.RegisterClass(
+		"cdktn.OpenTofuAesGcmMethod",
+		reflect.TypeOf((*OpenTofuAesGcmMethod)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberProperty{JsiiProperty: "name", GoGetter: "Name"},
+			_jsii_.MemberProperty{JsiiProperty: "type", GoGetter: "Type"},
+		},
+		func() interface{} {
+			j := jsiiProxy_OpenTofuAesGcmMethod{}
+			_jsii_.InitJsiiProxy(&j.jsiiProxy_OpenTofuEncryptionMethod)
+			return &j
+		},
+	)
+	_jsii_.RegisterStruct(
+		"cdktn.OpenTofuAesGcmMethodConfig",
+		reflect.TypeOf((*OpenTofuAesGcmMethodConfig)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"cdktn.OpenTofuAwsKmsAssumeRoleConfig",
+		reflect.TypeOf((*OpenTofuAwsKmsAssumeRoleConfig)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"cdktn.OpenTofuAwsKmsAssumeRoleWithWebIdentityConfig",
+		reflect.TypeOf((*OpenTofuAwsKmsAssumeRoleWithWebIdentityConfig)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"cdktn.OpenTofuAwsKmsEndpointsConfig",
+		reflect.TypeOf((*OpenTofuAwsKmsEndpointsConfig)(nil)).Elem(),
+	)
+	_jsii_.RegisterClass(
+		"cdktn.OpenTofuAwsKmsKeyProvider",
+		reflect.TypeOf((*OpenTofuAwsKmsKeyProvider)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberProperty{JsiiProperty: "name", GoGetter: "Name"},
+			_jsii_.MemberProperty{JsiiProperty: "type", GoGetter: "Type"},
+		},
+		func() interface{} {
+			j := jsiiProxy_OpenTofuAwsKmsKeyProvider{}
+			_jsii_.InitJsiiProxy(&j.jsiiProxy_OpenTofuKeyProvider)
+			return &j
+		},
+	)
+	_jsii_.RegisterStruct(
+		"cdktn.OpenTofuAwsKmsKeyProviderConfig",
+		reflect.TypeOf((*OpenTofuAwsKmsKeyProviderConfig)(nil)).Elem(),
+	)
+	_jsii_.RegisterClass(
+		"cdktn.OpenTofuAzureVaultKeyProvider",
+		reflect.TypeOf((*OpenTofuAzureVaultKeyProvider)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberProperty{JsiiProperty: "name", GoGetter: "Name"},
+			_jsii_.MemberProperty{JsiiProperty: "type", GoGetter: "Type"},
+		},
+		func() interface{} {
+			j := jsiiProxy_OpenTofuAzureVaultKeyProvider{}
+			_jsii_.InitJsiiProxy(&j.jsiiProxy_OpenTofuKeyProvider)
+			return &j
+		},
+	)
+	_jsii_.RegisterStruct(
+		"cdktn.OpenTofuAzureVaultKeyProviderConfig",
+		reflect.TypeOf((*OpenTofuAzureVaultKeyProviderConfig)(nil)).Elem(),
+	)
+	_jsii_.RegisterClass(
+		"cdktn.OpenTofuEncryption",
+		reflect.TypeOf((*OpenTofuEncryption)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "addRemoteStateSource", GoMethod: "AddRemoteStateSource"},
+			_jsii_.MemberProperty{JsiiProperty: "node", GoGetter: "Node"},
+			_jsii_.MemberProperty{JsiiProperty: "plan", GoGetter: "Plan"},
+			_jsii_.MemberProperty{JsiiProperty: "remoteState", GoGetter: "RemoteState"},
+			_jsii_.MemberProperty{JsiiProperty: "state", GoGetter: "State"},
+			_jsii_.MemberMethod{JsiiMethod: "toString", GoMethod: "ToString"},
+			_jsii_.MemberMethod{JsiiMethod: "with", GoMethod: "With"},
+		},
+		func() interface{} {
+			j := jsiiProxy_OpenTofuEncryption{}
+			_jsii_.InitJsiiProxy(&j.Type__constructsConstruct)
+			return &j
+		},
+	)
+	_jsii_.RegisterStruct(
+		"cdktn.OpenTofuEncryptionConfig",
+		reflect.TypeOf((*OpenTofuEncryptionConfig)(nil)).Elem(),
+	)
+	_jsii_.RegisterClass(
+		"cdktn.OpenTofuEncryptionMethod",
+		reflect.TypeOf((*OpenTofuEncryptionMethod)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberProperty{JsiiProperty: "name", GoGetter: "Name"},
+			_jsii_.MemberProperty{JsiiProperty: "type", GoGetter: "Type"},
+		},
+		func() interface{} {
+			return &jsiiProxy_OpenTofuEncryptionMethod{}
+		},
+	)
+	_jsii_.RegisterStruct(
+		"cdktn.OpenTofuEncryptionRemoteStateSource",
+		reflect.TypeOf((*OpenTofuEncryptionRemoteStateSource)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"cdktn.OpenTofuEncryptionRemoteStateTarget",
+		reflect.TypeOf((*OpenTofuEncryptionRemoteStateTarget)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"cdktn.OpenTofuEncryptionTarget",
+		reflect.TypeOf((*OpenTofuEncryptionTarget)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"cdktn.OpenTofuEncryptionWithKeysOptions",
+		reflect.TypeOf((*OpenTofuEncryptionWithKeysOptions)(nil)).Elem(),
+	)
+	_jsii_.RegisterClass(
+		"cdktn.OpenTofuExternalKeyProvider",
+		reflect.TypeOf((*OpenTofuExternalKeyProvider)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberProperty{JsiiProperty: "name", GoGetter: "Name"},
+			_jsii_.MemberProperty{JsiiProperty: "type", GoGetter: "Type"},
+		},
+		func() interface{} {
+			j := jsiiProxy_OpenTofuExternalKeyProvider{}
+			_jsii_.InitJsiiProxy(&j.jsiiProxy_OpenTofuKeyProvider)
+			return &j
+		},
+	)
+	_jsii_.RegisterStruct(
+		"cdktn.OpenTofuExternalKeyProviderConfig",
+		reflect.TypeOf((*OpenTofuExternalKeyProviderConfig)(nil)).Elem(),
+	)
+	_jsii_.RegisterClass(
+		"cdktn.OpenTofuExternalMethod",
+		reflect.TypeOf((*OpenTofuExternalMethod)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberProperty{JsiiProperty: "name", GoGetter: "Name"},
+			_jsii_.MemberProperty{JsiiProperty: "type", GoGetter: "Type"},
+		},
+		func() interface{} {
+			j := jsiiProxy_OpenTofuExternalMethod{}
+			_jsii_.InitJsiiProxy(&j.jsiiProxy_OpenTofuEncryptionMethod)
+			return &j
+		},
+	)
+	_jsii_.RegisterStruct(
+		"cdktn.OpenTofuExternalMethodConfig",
+		reflect.TypeOf((*OpenTofuExternalMethodConfig)(nil)).Elem(),
+	)
+	_jsii_.RegisterClass(
+		"cdktn.OpenTofuGcpKmsKeyProvider",
+		reflect.TypeOf((*OpenTofuGcpKmsKeyProvider)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberProperty{JsiiProperty: "name", GoGetter: "Name"},
+			_jsii_.MemberProperty{JsiiProperty: "type", GoGetter: "Type"},
+		},
+		func() interface{} {
+			j := jsiiProxy_OpenTofuGcpKmsKeyProvider{}
+			_jsii_.InitJsiiProxy(&j.jsiiProxy_OpenTofuKeyProvider)
+			return &j
+		},
+	)
+	_jsii_.RegisterStruct(
+		"cdktn.OpenTofuGcpKmsKeyProviderConfig",
+		reflect.TypeOf((*OpenTofuGcpKmsKeyProviderConfig)(nil)).Elem(),
+	)
+	_jsii_.RegisterClass(
+		"cdktn.OpenTofuKeyProvider",
+		reflect.TypeOf((*OpenTofuKeyProvider)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberProperty{JsiiProperty: "name", GoGetter: "Name"},
+			_jsii_.MemberProperty{JsiiProperty: "type", GoGetter: "Type"},
+		},
+		func() interface{} {
+			return &jsiiProxy_OpenTofuKeyProvider{}
+		},
+	)
+	_jsii_.RegisterStruct(
+		"cdktn.OpenTofuKeyProviderBaseConfig",
+		reflect.TypeOf((*OpenTofuKeyProviderBaseConfig)(nil)).Elem(),
+	)
+	_jsii_.RegisterClass(
+		"cdktn.OpenTofuOpenBaoKeyProvider",
+		reflect.TypeOf((*OpenTofuOpenBaoKeyProvider)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberProperty{JsiiProperty: "name", GoGetter: "Name"},
+			_jsii_.MemberProperty{JsiiProperty: "type", GoGetter: "Type"},
+		},
+		func() interface{} {
+			j := jsiiProxy_OpenTofuOpenBaoKeyProvider{}
+			_jsii_.InitJsiiProxy(&j.jsiiProxy_OpenTofuKeyProvider)
+			return &j
+		},
+	)
+	_jsii_.RegisterStruct(
+		"cdktn.OpenTofuOpenBaoKeyProviderConfig",
+		reflect.TypeOf((*OpenTofuOpenBaoKeyProviderConfig)(nil)).Elem(),
+	)
+	_jsii_.RegisterClass(
+		"cdktn.OpenTofuPbkdf2KeyProvider",
+		reflect.TypeOf((*OpenTofuPbkdf2KeyProvider)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberProperty{JsiiProperty: "name", GoGetter: "Name"},
+			_jsii_.MemberProperty{JsiiProperty: "type", GoGetter: "Type"},
+		},
+		func() interface{} {
+			j := jsiiProxy_OpenTofuPbkdf2KeyProvider{}
+			_jsii_.InitJsiiProxy(&j.jsiiProxy_OpenTofuKeyProvider)
+			return &j
+		},
+	)
+	_jsii_.RegisterStruct(
+		"cdktn.OpenTofuPbkdf2KeyProviderConfig",
+		reflect.TypeOf((*OpenTofuPbkdf2KeyProviderConfig)(nil)).Elem(),
+	)
+	_jsii_.RegisterClass(
+		"cdktn.OpenTofuUnencryptedMethod",
+		reflect.TypeOf((*OpenTofuUnencryptedMethod)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberProperty{JsiiProperty: "name", GoGetter: "Name"},
+			_jsii_.MemberProperty{JsiiProperty: "type", GoGetter: "Type"},
+		},
+		func() interface{} {
+			j := jsiiProxy_OpenTofuUnencryptedMethod{}
+			_jsii_.InitJsiiProxy(&j.jsiiProxy_OpenTofuEncryptionMethod)
+			return &j
+		},
+	)
 	_jsii_.RegisterStruct(
 		"cdktn.OssAssumeRole",
 		reflect.TypeOf((*OssAssumeRole)(nil)).Elem(),
