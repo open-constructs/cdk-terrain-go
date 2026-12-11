@@ -39,6 +39,11 @@ type IResolveContext interface {
 	SuppressBraces() *bool
 	// Experimental.
 	SetSuppressBraces(s *bool)
+	// True when object keys will be serialized by an expression builder (e.g. `tfExpression`), so literal template escaping in `resolve()` should be skipped to avoid double-escaping.
+	// Experimental.
+	SuppressKeyTemplateEscaping() *bool
+	// Experimental.
+	SetSuppressKeyTemplateEscaping(s *bool)
 	// True when ${} should not be included in the string to be resolved, outputs a warning.
 	//
 	// Default: false.
@@ -150,6 +155,24 @@ func (j *jsiiProxy_IResolveContext)SetSuppressBraces(val *bool) {
 	_jsii_.Set(
 		j,
 		"suppressBraces",
+		val,
+	)
+}
+
+func (j *jsiiProxy_IResolveContext) SuppressKeyTemplateEscaping() *bool {
+	var returns *bool
+	_jsii_.Get(
+		j,
+		"suppressKeyTemplateEscaping",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_IResolveContext)SetSuppressKeyTemplateEscaping(val *bool) {
+	_jsii_.Set(
+		j,
+		"suppressKeyTemplateEscaping",
 		val,
 	)
 }

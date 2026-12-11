@@ -1449,6 +1449,7 @@ func init() {
 			_jsii_.MemberMethod{JsiiMethod: "resolve", GoMethod: "Resolve"},
 			_jsii_.MemberProperty{JsiiProperty: "scope", GoGetter: "Scope"},
 			_jsii_.MemberProperty{JsiiProperty: "suppressBraces", GoGetter: "SuppressBraces"},
+			_jsii_.MemberProperty{JsiiProperty: "suppressKeyTemplateEscaping", GoGetter: "SuppressKeyTemplateEscaping"},
 			_jsii_.MemberProperty{JsiiProperty: "warnEscapes", GoGetter: "WarnEscapes"},
 		},
 		func() interface{} {
