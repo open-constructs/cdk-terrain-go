@@ -11,6 +11,10 @@ func validateTokenization_IsResolvableParameters(obj interface{}) error {
 	return nil
 }
 
+func validateTokenization_RegisterForeignTokenResolverParameters(resolver IForeignTokenResolver) error {
+	return nil
+}
+
 func validateTokenization_ResolveParameters(obj interface{}, options *ResolveOptions) error {
 	return nil
 }
@@ -40,6 +44,10 @@ func validateTokenization_ReverseStringParameters(s *string) error {
 }
 
 func validateTokenization_StringifyNumberParameters(x *float64) error {
+	return nil
+}
+
+func validateTokenization_UnregisterForeignTokenResolverParameters(resolver IForeignTokenResolver) error {
 	return nil
 }
 

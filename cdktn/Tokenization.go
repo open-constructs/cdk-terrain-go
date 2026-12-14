@@ -68,6 +68,26 @@ func Tokenization_IsResolvable(obj interface{}) *bool {
 	return returns
 }
 
+// Registers a resolver for tokens created by another token system.
+//
+// The registry is process-global. With no resolver registered, resolution
+// is unchanged. Registering the same resolver object twice has no effect,
+// but a new object is a new registration: register once per process (a
+// module-level singleton), not once per stack or per synth.
+// Experimental.
+func Tokenization_RegisterForeignTokenResolver(resolver IForeignTokenResolver) {
+	_init_.Initialize()
+
+	if err := validateTokenization_RegisterForeignTokenResolverParameters(resolver); err != nil {
+		panic(err)
+	}
+	_jsii_.StaticInvokeVoid(
+		"cdktn.Tokenization",
+		"registerForeignTokenResolver",
+		[]interface{}{resolver},
+	)
+}
+
 // Resolves an object by evaluating all tokens and removing any undefined or empty objects or arrays.
 //
 // Values can only be primitives, arrays or tokens. Other objects (i.e. with methods) will be rejected.
@@ -230,5 +250,20 @@ func Tokenization_StringifyNumber(x *float64) *string {
 	)
 
 	return returns
+}
+
+// Removes a resolver registered with `registerForeignTokenResolver`.
+// Experimental.
+func Tokenization_UnregisterForeignTokenResolver(resolver IForeignTokenResolver) {
+	_init_.Initialize()
+
+	if err := validateTokenization_UnregisterForeignTokenResolverParameters(resolver); err != nil {
+		panic(err)
+	}
+	_jsii_.StaticInvokeVoid(
+		"cdktn.Tokenization",
+		"unregisterForeignTokenResolver",
+		[]interface{}{resolver},
+	)
 }
 

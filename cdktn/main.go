@@ -1334,6 +1334,19 @@ func init() {
 		},
 	)
 	_jsii_.RegisterInterface(
+		"cdktn.IForeignTokenResolver",
+		reflect.TypeOf((*IForeignTokenResolver)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "claimsList", GoMethod: "ClaimsList"},
+			_jsii_.MemberMethod{JsiiMethod: "claimsNumber", GoMethod: "ClaimsNumber"},
+			_jsii_.MemberMethod{JsiiMethod: "claimsString", GoMethod: "ClaimsString"},
+			_jsii_.MemberMethod{JsiiMethod: "resolve", GoMethod: "Resolve"},
+		},
+		func() interface{} {
+			return &jsiiProxy_IForeignTokenResolver{}
+		},
+	)
+	_jsii_.RegisterInterface(
 		"cdktn.IFragmentConcatenator",
 		reflect.TypeOf((*IFragmentConcatenator)(nil)).Elem(),
 		[]_jsii_.Member{

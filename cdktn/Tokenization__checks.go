@@ -19,6 +19,14 @@ func validateTokenization_IsResolvableParameters(obj interface{}) error {
 	return nil
 }
 
+func validateTokenization_RegisterForeignTokenResolverParameters(resolver IForeignTokenResolver) error {
+	if resolver == nil {
+		return fmt.Errorf("parameter resolver is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func validateTokenization_ResolveParameters(obj interface{}, options *ResolveOptions) error {
 	if obj == nil {
 		return fmt.Errorf("parameter obj is required, but nil was provided")
@@ -85,6 +93,14 @@ func validateTokenization_ReverseStringParameters(s *string) error {
 func validateTokenization_StringifyNumberParameters(x *float64) error {
 	if x == nil {
 		return fmt.Errorf("parameter x is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func validateTokenization_UnregisterForeignTokenResolverParameters(resolver IForeignTokenResolver) error {
+	if resolver == nil {
+		return fmt.Errorf("parameter resolver is required, but nil was provided")
 	}
 
 	return nil
